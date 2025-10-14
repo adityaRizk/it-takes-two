@@ -8,6 +8,7 @@
 </head>
 <body>
     <div class="container">
+        <div class="bg"></div>
         <nav>
             <div class="brand">
                 <img src="img/logo.png" width="50px" height="50px" alt="Logo">
@@ -22,33 +23,194 @@
             </ul>
         </nav>
         <h1>Merchendise</h1>
-        <div class="modal">
-            <p class="close"></p>
-            <form action="" class="form">
-                <label for="">Nama</label>
-                <input type="text" name="" id=""><br>
-
-                <label for="">jumlah beli</label>
-                <input type="number" name="" id=""><br>
-
-                <button>Beli</button>
-            </form>
-        </div>
+        
         <div class="merch">
             <div class="card">
-                <img src="img/cover.png" alt="">
+                <img src="img/merch1.jpg" alt="" class="cover-image" id="cover-img1">
                 <p class="nama">Boneka</p>
                 <p class="harga">Rp. 250.000</p>
-                <label for="toggle" class="toggles">Buy</label>
-                <input type="checkbox" name="toggle" id="toggle">
+
+                <label for="toggle1" class="toggles">Buy</label>
+                <input type="checkbox" name="toggle1" id="toggle1" class="toggle">
+
+                <div class="modal1">
+                    <img src="img/merch1.jpg" class="merch-img" alt="">
+                    <div class="form">
+                        <label for="toggle1" class="close">x</label>
+                        <label for="">Nama</label>
+                        <input type="text" name="" id=""><br>
+
+                        <label for="">jumlah beli</label>
+                        <input type="number" name="" id=""><br>
+
+                        <button class="buy" onclick="change_img1()">Beli</button>
+                    </div>
+                </div>
             </div>
 
             <div class="card">
-                <img src="img/cover.png" alt="">
+                <img src="img/merch3.jpg" alt="" class="cover-image" id="cover-img2">
                 <p class="nama">Boneka</p>
                 <p class="harga">Rp. 250.000</p>
+
+                <label for="toggle2" class="toggles">Buy</label>
+                <input type="checkbox" name="toggle2" id="toggle2" class="toggle">
+
+                <div class="modal2">
+                    <img src="img/merch3.jpg" class="merch-img" alt="">
+                    <div action="" class="form">
+                        <label for="toggle2" class="close">x</label>
+                        <label for="">Nama</label>
+                        <input type="text" name="" id=""><br>
+
+                        <label for="">jumlah beli</label>
+                        <input type="number" name="" id=""><br>
+
+                        <button class="buy" onclick="change_img2()">Beli</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="img/merch4.jpeg" alt="" class="cover-image" id="cover-img3">
+                <p class="nama">Boneka</p>
+                <p class="harga">Rp. 250.000</p>
+
+                <label for="toggle3" class="toggles">Buy</label>
+                <input type="checkbox" name="toggle3" id="toggle3" class="toggle">
+
+                <div class="modal3">
+                    <img src="img/merch4.jpeg" class="merch-img" alt="">
+                    <div action="" class="form">
+                        <label for="toggle3" class="close">x</label>
+                        <label for="">Nama</label>
+                        <input type="text" name="" id=""><br>
+
+                        <label for="">jumlah beli</label>
+                        <input type="number" name="" id=""><br>
+
+                        <button class="buy" onclick="change_img3()">Beli</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/merch5.jpeg" alt="" class="cover-image" id="cover-img4">
+                <p class="nama">Boneka</p>
+                <p class="harga">Rp. 250.000</p>
+
+                <label for="toggle4" class="toggles">Buy</label>
+                <input type="checkbox" name="toggle4" id="toggle4" class="toggle">
+
+                <div class="modal4">
+                    <img src="img/merch5.jpeg" class="merch-img" alt="">
+                    <div action="" class="form">
+                        <label for="toggle4" class="close">x</label>
+                        <label for="">Nama</label>
+                        <input type="text" name="" id=""><br>
+
+                        <label for="">jumlah beli</label>
+                        <input type="number" name="" id=""><br>
+
+                        <button class="buy" onclick="change_img4()">Beli</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="justify-self: left;">
+                <img src="img/merch6.jpg" alt="" class="cover-image" id="cover-img5">
+                <p class="nama">Boneka</p>
+                <p class="harga">Rp. 250.000</p>
+
+                <label for="toggle5" class="toggles">Buy</label>
+                <input type="checkbox" name="toggle5" id="toggle5" class="toggle">
+
+                <div class="modal5">
+                    <img src="img/merch6.jpg" class="merch-img" alt="">
+                    <div action="" class="form">
+                        <label for="toggle5" class="close">x</label>
+                        <label for="">Nama</label>
+                        <input type="text" name="" id=""><br>
+
+                        <label for="">jumlah beli</label>
+                        <input type="number" name="" id=""><br>
+
+                        <button class="buy" onclick="change_img5()">Beli</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="justify-self: left;">
+                <img src="img/merch6.jpg" alt="" class="cover-image" >
+                <p class="nama">Boneka</p>
+                <p class="harga">Rp. 250.000</p>
+
+                <label for="toggle5" class="toggles">Buy</label>
+                <input type="checkbox" name="toggle5" id="toggle5" class="toggle">
+
+            </div>
+
+            <div class="card" style="justify-self: left;">
+                <img src="img/merch6.jpg" alt="" class="cover-image">
+                <p class="nama">Boneka</p>
+                <p class="harga">Rp. 250.000</p>
+
+                <label for="toggle5" class="toggles">Buy</label>
+                <input type="checkbox" name="toggle5" id="toggle5" class="toggle">
+
+            </div>
+
+            <div class="card" style="justify-self: left;">
+                <img src="img/merch6.jpg" alt="" class="cover-image">
+                <p class="nama">Boneka</p>
+                <p class="harga">Rp. 250.000</p>
+
+                <label for="toggle5" class="toggles">Buy</label>
+                <input type="checkbox" name="toggle5" id="toggle5" class="toggle">
+
             </div>
         </div>
     </div>
+
+    <script>
+        let img1 = document.getElementById("cover-img1")
+        let img2 = document.getElementById("cover-img2")
+        let img3 = document.getElementById("cover-img3")
+        let img4 = document.getElementById("cover-img4")
+        let img5 = document.getElementById("cover-img5")
+
+
+        function change_img1(){
+            document.getElementsByClassName("modal1")[0].style.display = "none"
+            img1.style.filter = "grayscale(100%)"
+        }
+
+        function change_img2(){
+            document.getElementsByClassName("modal2")[0].style.display = "none"
+            img2.style.filter = "grayscale(100%)"
+        }
+
+        function change_img3(){
+            document.getElementsByClassName("modal3")[0].style.display = "none"
+            img3.style.filter = "grayscale(100%)"
+        }
+
+        function change_img4(){
+            document.getElementsByClassName("modal4")[0].style.display = "none"
+            img4.style.filter = "grayscale(100%)"
+        }
+
+        function change_img5(){
+            document.getElementsByClassName("modal5")[0].style.display = "none"
+            img5.style.filter = "grayscale(100%)"
+        }
+
+        function openmodal(){
+            document.getElementsByClassName("modal1")[0].style.display = "flex"
+
+        }
+
+    </script>
 </body>
 </html>
+
